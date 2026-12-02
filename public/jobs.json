@@ -2648,7 +2648,7 @@
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Client Service Specialist",
+    "title": "Senior Platform Engineer",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2678,14 +2678,14 @@
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111954/Client-Service-Specialist",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111954/Client-Service-Specialist"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111808/Senior-Platform-Engineer",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111808/Senior-Platform-Engineer"
   },
   {
     "id": "job-zelis-3",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Director, Security Architecture & Security Services",
+    "title": "Account Development Manager",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2715,14 +2715,14 @@
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111942/Director-Security-Architecture-Security-Services",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111942/Director-Security-Architecture-Security-Services"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111961/Account-Development-Manager",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111961/Account-Development-Manager"
   },
   {
     "id": "job-zelis-4",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Healthcare Operations Training Specialist",
+    "title": "Workday Financials Senior Manager",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2752,8 +2752,8 @@
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111921/Healthcare-Operations-Training-Specialist",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111921/Healthcare-Operations-Training-Specialist"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111900/Workday-Financials-Senior-Manager",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111900/Workday-Financials-Senior-Manager"
   },
   {
     "id": "job-solenis-1",
@@ -2944,7 +2944,7 @@
     "id": "job-dazn-4",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Affiliate Account Manager",
+    "title": "Analytics Engineer",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2974,8 +2974,8 @@
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/66104c01-d88f-4403-8fea-1c4088bf7593",
-    "jobUrl": "https://careers.dazn.com/en/postings/66104c01-d88f-4403-8fea-1c4088bf7593"
+    "applyUrl": "https://careers.dazn.com/en/postings/5d616d5e-ac73-4ae2-b992-c01df9f5cb07",
+    "jobUrl": "https://careers.dazn.com/en/postings/5d616d5e-ac73-4ae2-b992-c01df9f5cb07"
   },
   {
     "id": "job-thomson-reuters-1",
@@ -4362,38 +4362,116 @@
     "id": "job-qualcomm-1",
     "companyId": "qualcomm",
     "companyName": "Qualcomm Hyderabad Campus",
-    "title": "Developer",
+    "title": "Lead Generative AI & Foundation Models Specialist - Qualcomm",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b936 - \u20b958 LPA",
     "postedDaysAgo": 1,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "LangChain",
+      "RAG"
     ],
-    "description": "Exciting engineering and technical opportunities at Qualcomm Hyderabad Campus Hyderabad.",
+    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Qualcomm Hyderabad Campus.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.qualcomm.com/developer",
-    "jobUrl": "https://www.qualcomm.com/developer"
+    "applyUrl": "https://www.qualcomm.com/company/careers",
+    "jobUrl": "https://www.qualcomm.com/company/careers"
+  },
+  {
+    "id": "job-qualcomm-2",
+    "companyId": "qualcomm",
+    "companyName": "Qualcomm Hyderabad Campus",
+    "title": "Applied Machine Learning & Computer Vision Engineer - Qualcomm",
+    "roleCategory": "Engineering",
+    "industry": "AI & DeepTech",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "workMode": "Hybrid",
+    "salaryRange": "\u20b924 - \u20b940 LPA",
+    "postedDaysAgo": 2,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "TensorFlow",
+      "FastAPI"
+    ],
+    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
+    "responsibilities": [
+      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
+    ],
+    "requirements": [
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
+    ],
+    "perks": [
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
+    ],
+    "applyUrl": "https://www.qualcomm.com/company/careers",
+    "jobUrl": "https://www.qualcomm.com/company/careers"
+  },
+  {
+    "id": "job-qualcomm-3",
+    "companyId": "qualcomm",
+    "companyName": "Qualcomm Hyderabad Campus",
+    "title": "AI Infrastructure & GPU Acceleration Specialist - Qualcomm",
+    "roleCategory": "Engineering",
+    "industry": "AI & DeepTech",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "workMode": "Hybrid",
+    "salaryRange": "\u20b930 - \u20b950 LPA",
+    "postedDaysAgo": 3,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "C++",
+      "CUDA",
+      "Kubernetes",
+      "Linux Kernel"
+    ],
+    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
+    "responsibilities": [
+      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
+    ],
+    "requirements": [
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
+    ],
+    "perks": [
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
+    ],
+    "applyUrl": "https://www.qualcomm.com/company/careers",
+    "jobUrl": "https://www.qualcomm.com/company/careers"
   },
   {
     "id": "job-amd-1",
