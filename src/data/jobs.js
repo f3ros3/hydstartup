@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 321
+// Total Jobs: 318
 
 export const HYDERABAD_JOBS = [
   {
@@ -423,117 +423,75 @@ export const HYDERABAD_JOBS = [
     "id": "job-keka-hr-1",
     "companyId": "keka-hr",
     "companyName": "Keka HR",
-    "title": "Senior Full Stack Cloud Platform Engineer - Keka",
+    "title": "CHRO\n                                                 People leaders",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "gachibowli",
     "area": "Gachibowli, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Keka HR's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Keka HR Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Keka HR.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Keka HR.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.keka.com/careers",
-    "jobUrl": "https://www.keka.com/careers"
+    "applyUrl": "https://www.keka.com/us/hr-software-for-chros",
+    "jobUrl": "https://www.keka.com/us/hr-software-for-chros"
   },
   {
     "id": "job-keka-hr-2",
     "companyId": "keka-hr",
     "companyName": "Keka HR",
-    "title": "Lead Distributed Systems & Kafka Architect - Keka",
+    "title": "CFO\n                                                 Finance leaders",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "gachibowli",
     "area": "Gachibowli, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Keka HR's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Keka HR Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Keka HR.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Keka HR.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.keka.com/careers",
-    "jobUrl": "https://www.keka.com/careers"
-  },
-  {
-    "id": "job-keka-hr-3",
-    "companyId": "keka-hr",
-    "companyName": "Keka HR",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Keka",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "gachibowli",
-    "area": "Gachibowli, Hyderabad",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
-    ],
-    "description": "Join Keka HR's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Keka HR.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.keka.com/careers",
-    "jobUrl": "https://www.keka.com/careers"
+    "applyUrl": "https://www.keka.com/hr-software-for-cfos",
+    "jobUrl": "https://www.keka.com/hr-software-for-cfos"
   },
   {
     "id": "job-dhruva-space-1",
@@ -2652,7 +2610,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Senior Platform Engineer",
+    "title": "Service Reliability Specialist",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2682,14 +2640,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111808/Senior-Platform-Engineer",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111808/Senior-Platform-Engineer"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist"
   },
   {
     "id": "job-zelis-3",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Account Development Manager",
+    "title": "Manager, Provider Dispute Resolution",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2719,14 +2677,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111961/Account-Development-Manager",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111961/Account-Development-Manager"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution"
   },
   {
     "id": "job-zelis-4",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Workday Financials Senior Manager",
+    "title": "Leadership",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2756,8 +2714,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111900/Workday-Financials-Senior-Manager",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111900/Workday-Financials-Senior-Manager"
+    "applyUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d",
+    "jobUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d"
   },
   {
     "id": "job-solenis-1",
@@ -4366,116 +4324,38 @@ export const HYDERABAD_JOBS = [
     "id": "job-qualcomm-1",
     "companyId": "qualcomm",
     "companyName": "Qualcomm Hyderabad Campus",
-    "title": "Lead Generative AI & Foundation Models Specialist - Qualcomm",
+    "title": "Developer",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b936 - \u20b958 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Python",
-      "PyTorch",
-      "LLMs",
-      "LangChain",
-      "RAG"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Qualcomm Hyderabad Campus Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Qualcomm Hyderabad Campus.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.qualcomm.com/company/careers",
-    "jobUrl": "https://www.qualcomm.com/company/careers"
-  },
-  {
-    "id": "job-qualcomm-2",
-    "companyId": "qualcomm",
-    "companyName": "Qualcomm Hyderabad Campus",
-    "title": "Applied Machine Learning & Computer Vision Engineer - Qualcomm",
-    "roleCategory": "Engineering",
-    "industry": "AI & DeepTech",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b924 - \u20b940 LPA",
-    "postedDaysAgo": 2,
-    "hubId": "t-hub-raidurg",
-    "area": "Knowledge City / Raidurg, Hyderabad",
-    "skills": [
-      "Python",
-      "OpenCV",
-      "TensorFlow",
-      "FastAPI"
-    ],
-    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.qualcomm.com/company/careers",
-    "jobUrl": "https://www.qualcomm.com/company/careers"
-  },
-  {
-    "id": "job-qualcomm-3",
-    "companyId": "qualcomm",
-    "companyName": "Qualcomm Hyderabad Campus",
-    "title": "AI Infrastructure & GPU Acceleration Specialist - Qualcomm",
-    "roleCategory": "Engineering",
-    "industry": "AI & DeepTech",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b930 - \u20b950 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "t-hub-raidurg",
-    "area": "Knowledge City / Raidurg, Hyderabad",
-    "skills": [
-      "C++",
-      "CUDA",
-      "Kubernetes",
-      "Linux Kernel"
-    ],
-    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.qualcomm.com/company/careers",
-    "jobUrl": "https://www.qualcomm.com/company/careers"
+    "applyUrl": "https://www.qualcomm.com/developer",
+    "jobUrl": "https://www.qualcomm.com/developer"
   },
   {
     "id": "job-amd-1",
