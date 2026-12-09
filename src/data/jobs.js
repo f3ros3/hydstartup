@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 315
+// Total Jobs: 319
 
 export const HYDERABAD_JOBS = [
   {
@@ -2573,7 +2573,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Program Manager",
+    "title": "Senior Analyst - Cybersecurity Program & Policy",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2603,14 +2603,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111904/Program-Manager",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111904/Program-Manager"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111969/Senior-Analyst-Cybersecurity-Program-Policy",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111969/Senior-Analyst-Cybersecurity-Program-Policy"
   },
   {
     "id": "job-zelis-3",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Sr Security Engineer \u2013 Non-Human Identity",
+    "title": "Quality Assurance Engineer",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2640,14 +2640,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111998/Sr-Security-Engineer-Non-Human-Identity",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111998/Sr-Security-Engineer-Non-Human-Identity"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111989/Quality-Assurance-Engineer",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111989/Quality-Assurance-Engineer"
   },
   {
     "id": "job-zelis-4",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Senior Identity and Access Management (IAM) Engineer",
+    "title": "Leadership",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2677,8 +2677,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR110900/Senior-Identity-and-Access-Management-IAM-Engineer",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR110900/Senior-Identity-and-Access-Management-IAM-Engineer"
+    "applyUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d",
+    "jobUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d"
   },
   {
     "id": "job-solenis-1",
@@ -2758,79 +2758,149 @@ export const HYDERABAD_JOBS = [
     "id": "job-dazn-1",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Real-Time Multiplayer Game Engine Backend Developer - DAZN",
+    "title": "(Junior) Partner Marketing Manager M/F/D",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b926 - \u20b944 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "C++",
-      "Go",
-      "WebSockets",
-      "Redis",
-      "AWS Gamelift"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join DAZN Tech Hub's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at DAZN Tech Hub Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering DAZN Tech Hub.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for DAZN Tech Hub.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/",
-    "jobUrl": "https://careers.dazn.com/"
+    "applyUrl": "https://careers.dazn.com/en/postings/111dc1f1-f379-4ed7-b3f6-886c5d5e717c",
+    "jobUrl": "https://careers.dazn.com/en/postings/111dc1f1-f379-4ed7-b3f6-886c5d5e717c"
   },
   {
     "id": "job-dazn-2",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "3D Graphics & Interactive WebGL Systems Engineer - DAZN",
+    "title": "Android Engineer",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b920 - \u20b934 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Three.js",
-      "WebGL",
-      "TypeScript",
-      "React",
-      "Shaders"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join DAZN Tech Hub's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at DAZN Tech Hub Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering DAZN Tech Hub.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for DAZN Tech Hub.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/",
-    "jobUrl": "https://careers.dazn.com/"
+    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
+    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
+  },
+  {
+    "id": "job-dazn-3",
+    "companyId": "dazn",
+    "companyName": "DAZN Tech Hub",
+    "title": "Android EngineerPoland - KatowiceTechnologyPermanent - Full Time",
+    "roleCategory": "Engineering",
+    "industry": "Gaming & Media",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 3,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at DAZN Tech Hub Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for DAZN Tech Hub.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
+    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
+  },
+  {
+    "id": "job-dazn-4",
+    "companyId": "dazn",
+    "companyName": "DAZN Tech Hub",
+    "title": "Conversational Developer",
+    "roleCategory": "Engineering",
+    "industry": "Gaming & Media",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 4,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at DAZN Tech Hub Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for DAZN Tech Hub.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://careers.dazn.com/en/postings/9f46a2fa-ca7a-4593-9d3a-51a371fbea38",
+    "jobUrl": "https://careers.dazn.com/en/postings/9f46a2fa-ca7a-4593-9d3a-51a371fbea38"
   },
   {
     "id": "job-thomson-reuters-1",
@@ -4217,38 +4287,116 @@ export const HYDERABAD_JOBS = [
     "id": "job-qualcomm-1",
     "companyId": "qualcomm",
     "companyName": "Qualcomm Hyderabad Campus",
-    "title": "Developer",
+    "title": "Lead Generative AI & Foundation Models Specialist - Qualcomm",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b936 - \u20b958 LPA",
     "postedDaysAgo": 1,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "LangChain",
+      "RAG"
     ],
-    "description": "Exciting engineering and technical opportunities at Qualcomm Hyderabad Campus Hyderabad.",
+    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Qualcomm Hyderabad Campus.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.qualcomm.com/developer",
-    "jobUrl": "https://www.qualcomm.com/developer"
+    "applyUrl": "https://www.qualcomm.com/company/careers",
+    "jobUrl": "https://www.qualcomm.com/company/careers"
+  },
+  {
+    "id": "job-qualcomm-2",
+    "companyId": "qualcomm",
+    "companyName": "Qualcomm Hyderabad Campus",
+    "title": "Applied Machine Learning & Computer Vision Engineer - Qualcomm",
+    "roleCategory": "Engineering",
+    "industry": "AI & DeepTech",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "workMode": "Hybrid",
+    "salaryRange": "\u20b924 - \u20b940 LPA",
+    "postedDaysAgo": 2,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "TensorFlow",
+      "FastAPI"
+    ],
+    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
+    "responsibilities": [
+      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
+    ],
+    "requirements": [
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
+    ],
+    "perks": [
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
+    ],
+    "applyUrl": "https://www.qualcomm.com/company/careers",
+    "jobUrl": "https://www.qualcomm.com/company/careers"
+  },
+  {
+    "id": "job-qualcomm-3",
+    "companyId": "qualcomm",
+    "companyName": "Qualcomm Hyderabad Campus",
+    "title": "AI Infrastructure & GPU Acceleration Specialist - Qualcomm",
+    "roleCategory": "Engineering",
+    "industry": "AI & DeepTech",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "workMode": "Hybrid",
+    "salaryRange": "\u20b930 - \u20b950 LPA",
+    "postedDaysAgo": 3,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "C++",
+      "CUDA",
+      "Kubernetes",
+      "Linux Kernel"
+    ],
+    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
+    "responsibilities": [
+      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
+    ],
+    "requirements": [
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
+    ],
+    "perks": [
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
+    ],
+    "applyUrl": "https://www.qualcomm.com/company/careers",
+    "jobUrl": "https://www.qualcomm.com/company/careers"
   },
   {
     "id": "job-amd-1",
