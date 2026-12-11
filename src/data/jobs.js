@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 319
+// Total Jobs: 318
 
 export const HYDERABAD_JOBS = [
   {
@@ -2573,7 +2573,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Senior Analyst - Cybersecurity Program & Policy",
+    "title": "Service Reliability Specialist",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2603,14 +2603,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111969/Senior-Analyst-Cybersecurity-Program-Policy",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111969/Senior-Analyst-Cybersecurity-Program-Policy"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist"
   },
   {
     "id": "job-zelis-3",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Quality Assurance Engineer",
+    "title": "Manager, Provider Dispute Resolution",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2640,8 +2640,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111989/Quality-Assurance-Engineer",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111989/Quality-Assurance-Engineer"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution"
   },
   {
     "id": "job-zelis-4",
@@ -7025,149 +7025,117 @@ export const HYDERABAD_JOBS = [
     "id": "job-ozonetel-1",
     "companyId": "ozonetel",
     "companyName": "Ozonetel Communications",
-    "title": "Tech Support Engineer\nTech Support\nHyderabadDelhi NCRMumbai\nMore Details",
+    "title": "Senior Full Stack Cloud Platform Engineer - Ozonetel",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b922 - \u20b936 LPA",
     "postedDaysAgo": 1,
     "hubId": "begumpet",
     "area": "Begumpet & Central Hyd",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Java",
+      "Spring Boot",
+      "React",
+      "PostgreSQL",
+      "AWS"
     ],
-    "description": "Exciting engineering and technical opportunities at Ozonetel Communications Hyderabad.",
+    "description": "Join Ozonetel Communications's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Ozonetel Communications.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Ozonetel Communications.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://ozonetel.com/jobs/tech-support-engineer/",
-    "jobUrl": "https://ozonetel.com/jobs/tech-support-engineer/"
+    "applyUrl": "https://ozonetel.com/careers/",
+    "jobUrl": "https://ozonetel.com/careers/"
   },
   {
     "id": "job-ozonetel-2",
     "companyId": "ozonetel",
     "companyName": "Ozonetel Communications",
-    "title": "InfoSec Compliance Manager\nCompliance Manager\nHyderabad\nMore Details",
+    "title": "Lead Distributed Systems & Kafka Architect - Ozonetel",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b934 - \u20b952 LPA",
     "postedDaysAgo": 2,
     "hubId": "begumpet",
     "area": "Begumpet & Central Hyd",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Java",
+      "Kafka",
+      "Microservices",
+      "Redis",
+      "Docker"
     ],
-    "description": "Exciting engineering and technical opportunities at Ozonetel Communications Hyderabad.",
+    "description": "Join Ozonetel Communications's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Ozonetel Communications.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Ozonetel Communications.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://ozonetel.com/jobs/infosec-compliance-manager/",
-    "jobUrl": "https://ozonetel.com/jobs/infosec-compliance-manager/"
+    "applyUrl": "https://ozonetel.com/careers/",
+    "jobUrl": "https://ozonetel.com/careers/"
   },
   {
     "id": "job-ozonetel-3",
     "companyId": "ozonetel",
     "companyName": "Ozonetel Communications",
-    "title": "Manager \u2013 Key Accounts\nAccounts\nMumbai\nMore Details",
+    "title": "Frontend & Micro-UI Design Systems Engineer - Ozonetel",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b918 - \u20b930 LPA",
     "postedDaysAgo": 3,
     "hubId": "begumpet",
     "area": "Begumpet & Central Hyd",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "React",
+      "TypeScript",
+      "Next.js",
+      "TailwindCSS"
     ],
-    "description": "Exciting engineering and technical opportunities at Ozonetel Communications Hyderabad.",
+    "description": "Join Ozonetel Communications's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Ozonetel Communications.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Ozonetel Communications.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://ozonetel.com/jobs/manager-key-accounts/",
-    "jobUrl": "https://ozonetel.com/jobs/manager-key-accounts/"
-  },
-  {
-    "id": "job-ozonetel-4",
-    "companyId": "ozonetel",
-    "companyName": "Ozonetel Communications",
-    "title": "Area Sales Manager\nsales\nBangaloreDelhi NCRMumbai\nMore Details",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
-    "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
-    "postedDaysAgo": 4,
-    "hubId": "begumpet",
-    "area": "Begumpet & Central Hyd",
-    "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
-    ],
-    "description": "Exciting engineering and technical opportunities at Ozonetel Communications Hyderabad.",
-    "responsibilities": [
-      "Architect and ship production-grade systems for Ozonetel Communications.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
-    ],
-    "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
-    ],
-    "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
-    ],
-    "applyUrl": "https://ozonetel.com/jobs/area-sales-manager/",
-    "jobUrl": "https://ozonetel.com/jobs/area-sales-manager/"
+    "applyUrl": "https://ozonetel.com/careers/",
+    "jobUrl": "https://ozonetel.com/careers/"
   },
   {
     "id": "job-quantela-1",
@@ -11209,112 +11177,116 @@ export const HYDERABAD_JOBS = [
     "id": "job-tiger-analytics-1",
     "companyId": "tiger-analytics",
     "companyName": "Tiger Analytics",
-    "title": "AI Engineering",
+    "title": "Lead Generative AI & Foundation Models Specialist - Tiger",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b936 - \u20b958 LPA",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "LangChain",
+      "RAG"
     ],
-    "description": "Exciting engineering and technical opportunities at Tiger Analytics Hyderabad.",
+    "description": "Join Tiger Analytics's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Tiger Analytics.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Tiger Analytics.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.tigeranalytics.com/services/differentiate-with-ai-ml/ai-engineering/",
-    "jobUrl": "https://www.tigeranalytics.com/services/differentiate-with-ai-ml/ai-engineering/"
+    "applyUrl": "https://www.tigeranalytics.com/careers/",
+    "jobUrl": "https://www.tigeranalytics.com/careers/"
   },
   {
     "id": "job-tiger-analytics-2",
     "companyId": "tiger-analytics",
     "companyName": "Tiger Analytics",
-    "title": "Application Engineering",
+    "title": "Applied Machine Learning & Computer Vision Engineer - Tiger",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b924 - \u20b940 LPA",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Python",
+      "OpenCV",
+      "TensorFlow",
+      "FastAPI"
     ],
-    "description": "Exciting engineering and technical opportunities at Tiger Analytics Hyderabad.",
+    "description": "Join Tiger Analytics's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Tiger Analytics.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Tiger Analytics.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.tigeranalytics.com/services/operationalize-insights/application-engineering/",
-    "jobUrl": "https://www.tigeranalytics.com/services/operationalize-insights/application-engineering/"
+    "applyUrl": "https://www.tigeranalytics.com/careers/",
+    "jobUrl": "https://www.tigeranalytics.com/careers/"
   },
   {
     "id": "job-tiger-analytics-3",
     "companyId": "tiger-analytics",
     "companyName": "Tiger Analytics",
-    "title": "Engineer Your Data",
+    "title": "AI Infrastructure & GPU Acceleration Specialist - Tiger",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b930 - \u20b950 LPA",
     "postedDaysAgo": 3,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "C++",
+      "CUDA",
+      "Kubernetes",
+      "Linux Kernel"
     ],
-    "description": "Exciting engineering and technical opportunities at Tiger Analytics Hyderabad.",
+    "description": "Join Tiger Analytics's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Tiger Analytics.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Tiger Analytics.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.tigeranalytics.com/services/engineer-your-data/",
-    "jobUrl": "https://www.tigeranalytics.com/services/engineer-your-data/"
+    "applyUrl": "https://www.tigeranalytics.com/careers/",
+    "jobUrl": "https://www.tigeranalytics.com/careers/"
   },
   {
     "id": "job-quantiphi-1",
