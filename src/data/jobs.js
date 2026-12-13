@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 318
+// Total Jobs: 311
 
 export const HYDERABAD_JOBS = [
   {
@@ -2573,7 +2573,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Service Reliability Specialist",
+    "title": "Director, Security Architecture & Security Services - Hands On Technical",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2603,14 +2603,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111942/Director-Security-Architecture-Security-Services-Hands-On-Technical",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111942/Director-Security-Architecture-Security-Services-Hands-On-Technical"
   },
   {
     "id": "job-zelis-3",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Manager, Provider Dispute Resolution",
+    "title": "Regulatory Pricer Analyst",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2640,14 +2640,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111975/Regulatory-Pricer-Analyst",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111975/Regulatory-Pricer-Analyst"
   },
   {
     "id": "job-zelis-4",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Leadership",
+    "title": "Senior / Lead Site Reliability Engineer",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2677,8 +2677,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d",
-    "jobUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111915/Senior-Lead-Site-Reliability-Engineer",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111915/Senior-Lead-Site-Reliability-Engineer"
   },
   {
     "id": "job-solenis-1",
@@ -2864,43 +2864,6 @@ export const HYDERABAD_JOBS = [
     ],
     "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
     "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
-  },
-  {
-    "id": "job-dazn-4",
-    "companyId": "dazn",
-    "companyName": "DAZN Tech Hub",
-    "title": "Conversational Developer",
-    "roleCategory": "Engineering",
-    "industry": "Gaming & Media",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
-    "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
-    "postedDaysAgo": 4,
-    "hubId": "t-hub-raidurg",
-    "area": "Knowledge City / Raidurg, Hyderabad",
-    "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
-    ],
-    "description": "Exciting engineering and technical opportunities at DAZN Tech Hub Hyderabad.",
-    "responsibilities": [
-      "Architect and ship production-grade systems for DAZN Tech Hub.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
-    ],
-    "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
-    ],
-    "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
-    ],
-    "applyUrl": "https://careers.dazn.com/en/postings/9f46a2fa-ca7a-4593-9d3a-51a371fbea38",
-    "jobUrl": "https://careers.dazn.com/en/postings/9f46a2fa-ca7a-4593-9d3a-51a371fbea38"
   },
   {
     "id": "job-thomson-reuters-1",
@@ -4287,116 +4250,38 @@ export const HYDERABAD_JOBS = [
     "id": "job-qualcomm-1",
     "companyId": "qualcomm",
     "companyName": "Qualcomm Hyderabad Campus",
-    "title": "Lead Generative AI & Foundation Models Specialist - Qualcomm",
+    "title": "Developer",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b936 - \u20b958 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Python",
-      "PyTorch",
-      "LLMs",
-      "LangChain",
-      "RAG"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Qualcomm Hyderabad Campus Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Qualcomm Hyderabad Campus.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.qualcomm.com/company/careers",
-    "jobUrl": "https://www.qualcomm.com/company/careers"
-  },
-  {
-    "id": "job-qualcomm-2",
-    "companyId": "qualcomm",
-    "companyName": "Qualcomm Hyderabad Campus",
-    "title": "Applied Machine Learning & Computer Vision Engineer - Qualcomm",
-    "roleCategory": "Engineering",
-    "industry": "AI & DeepTech",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b924 - \u20b940 LPA",
-    "postedDaysAgo": 2,
-    "hubId": "t-hub-raidurg",
-    "area": "Knowledge City / Raidurg, Hyderabad",
-    "skills": [
-      "Python",
-      "OpenCV",
-      "TensorFlow",
-      "FastAPI"
-    ],
-    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.qualcomm.com/company/careers",
-    "jobUrl": "https://www.qualcomm.com/company/careers"
-  },
-  {
-    "id": "job-qualcomm-3",
-    "companyId": "qualcomm",
-    "companyName": "Qualcomm Hyderabad Campus",
-    "title": "AI Infrastructure & GPU Acceleration Specialist - Qualcomm",
-    "roleCategory": "Engineering",
-    "industry": "AI & DeepTech",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b930 - \u20b950 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "t-hub-raidurg",
-    "area": "Knowledge City / Raidurg, Hyderabad",
-    "skills": [
-      "C++",
-      "CUDA",
-      "Kubernetes",
-      "Linux Kernel"
-    ],
-    "description": "Join Qualcomm Hyderabad Campus's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Qualcomm Hyderabad Campus.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.qualcomm.com/company/careers",
-    "jobUrl": "https://www.qualcomm.com/company/careers"
+    "applyUrl": "https://www.qualcomm.com/developer",
+    "jobUrl": "https://www.qualcomm.com/developer"
   },
   {
     "id": "job-amd-1",
@@ -7256,75 +7141,117 @@ export const HYDERABAD_JOBS = [
     "id": "job-qualizeal-1",
     "companyId": "qualizeal",
     "companyName": "QualiZeal",
-    "title": "Site Reliability Engineering",
+    "title": "Senior Full Stack Cloud Platform Engineer - QualiZeal",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b922 - \u20b936 LPA",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Java",
+      "Spring Boot",
+      "React",
+      "PostgreSQL",
+      "AWS"
     ],
-    "description": "Exciting engineering and technical opportunities at QualiZeal Hyderabad.",
+    "description": "Join QualiZeal's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for QualiZeal.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering QualiZeal.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://qualizeal.com/services/site-reliability-engineering/",
-    "jobUrl": "https://qualizeal.com/services/site-reliability-engineering/"
+    "applyUrl": "https://qualizeal.com/careers/",
+    "jobUrl": "https://qualizeal.com/careers/"
   },
   {
     "id": "job-qualizeal-2",
     "companyId": "qualizeal",
     "companyName": "QualiZeal",
-    "title": "Analyst Recognitions",
+    "title": "Lead Distributed Systems & Kafka Architect - QualiZeal",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b934 - \u20b952 LPA",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Java",
+      "Kafka",
+      "Microservices",
+      "Redis",
+      "Docker"
     ],
-    "description": "Exciting engineering and technical opportunities at QualiZeal Hyderabad.",
+    "description": "Join QualiZeal's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for QualiZeal.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering QualiZeal.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://qualizeal.com/analyst-recognitions/",
-    "jobUrl": "https://qualizeal.com/analyst-recognitions/"
+    "applyUrl": "https://qualizeal.com/careers/",
+    "jobUrl": "https://qualizeal.com/careers/"
+  },
+  {
+    "id": "job-qualizeal-3",
+    "companyId": "qualizeal",
+    "companyName": "QualiZeal",
+    "title": "Frontend & Micro-UI Design Systems Engineer - QualiZeal",
+    "roleCategory": "Engineering",
+    "industry": "SaaS / Enterprise",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "workMode": "Hybrid",
+    "salaryRange": "\u20b918 - \u20b930 LPA",
+    "postedDaysAgo": 3,
+    "hubId": "hitec-city",
+    "area": "HITEC City, Hyderabad",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "TailwindCSS"
+    ],
+    "description": "Join QualiZeal's Hyderabad center building scalable technology solutions.",
+    "responsibilities": [
+      "Build high-performance software modules powering QualiZeal.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
+    ],
+    "requirements": [
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
+    ],
+    "perks": [
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
+    ],
+    "applyUrl": "https://qualizeal.com/careers/",
+    "jobUrl": "https://qualizeal.com/careers/"
   },
   {
     "id": "job-pando-ai-1",
@@ -8361,117 +8288,149 @@ export const HYDERABAD_JOBS = [
     "id": "job-highspot-hyd-1",
     "companyId": "highspot-hyd",
     "companyName": "Highspot Hyderabad",
-    "title": "Senior Full Stack Cloud Platform Engineer - Highspot",
+    "title": "Revenue Leaders",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Highspot Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Highspot Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Highspot Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Highspot Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.highspot.com/careers/",
-    "jobUrl": "https://www.highspot.com/careers/"
+    "applyUrl": "https://www.highspot.com/solutions/teams/revenue/",
+    "jobUrl": "https://www.highspot.com/solutions/teams/revenue/"
   },
   {
     "id": "job-highspot-hyd-2",
     "companyId": "highspot-hyd",
     "companyName": "Highspot Hyderabad",
-    "title": "Lead Distributed Systems & Kafka Architect - Highspot",
+    "title": "IT Leaders",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Highspot Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Highspot Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Highspot Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Highspot Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.highspot.com/careers/",
-    "jobUrl": "https://www.highspot.com/careers/"
+    "applyUrl": "https://www.highspot.com/solutions/teams/information-technology/",
+    "jobUrl": "https://www.highspot.com/solutions/teams/information-technology/"
   },
   {
     "id": "job-highspot-hyd-3",
     "companyId": "highspot-hyd",
     "companyName": "Highspot Hyderabad",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Highspot",
+    "title": "Analyst 3rd Party Reports",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 3,
     "hubId": "t-hub-raidurg",
     "area": "Knowledge City / Raidurg, Hyderabad",
     "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Highspot Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Highspot Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Highspot Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Highspot Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.highspot.com/careers/",
-    "jobUrl": "https://www.highspot.com/careers/"
+    "applyUrl": "https://www.highspot.com/resources/analyst-third-party-reports/",
+    "jobUrl": "https://www.highspot.com/resources/analyst-third-party-reports/"
+  },
+  {
+    "id": "job-highspot-hyd-4",
+    "companyId": "highspot-hyd",
+    "companyName": "Highspot Hyderabad",
+    "title": "Leadership",
+    "roleCategory": "Engineering",
+    "industry": "SaaS / Enterprise",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 4,
+    "hubId": "t-hub-raidurg",
+    "area": "Knowledge City / Raidurg, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at Highspot Hyderabad Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for Highspot Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://www.highspot.com/company/leadership/",
+    "jobUrl": "https://www.highspot.com/company/leadership/"
   },
   {
     "id": "job-turing-hyd-1",
@@ -8708,194 +8667,149 @@ export const HYDERABAD_JOBS = [
     "id": "job-vivriti-hyd-1",
     "companyId": "vivriti-hyd",
     "companyName": "Vivriti Capital (Tech Hub)",
-    "title": "Senior Full Stack Cloud Platform Engineer - Vivriti",
+    "title": "Leadership The core team powering us",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "financial-district",
     "area": "Financial District / Nanakramguda, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Vivriti Capital (Tech Hub)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Vivriti Capital (Tech Hub) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Vivriti Capital (Tech Hub).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Vivriti Capital (Tech Hub).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.vivriticapital.com/careers",
-    "jobUrl": "https://www.vivriticapital.com/careers"
+    "applyUrl": "https://www.vivriticapital.com/leadership.html",
+    "jobUrl": "https://www.vivriticapital.com/leadership.html"
   },
   {
     "id": "job-vivriti-hyd-2",
     "companyId": "vivriti-hyd",
     "companyName": "Vivriti Capital (Tech Hub)",
-    "title": "Lead Distributed Systems & Kafka Architect - Vivriti",
+    "title": "Leadership",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "financial-district",
     "area": "Financial District / Nanakramguda, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Vivriti Capital (Tech Hub)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Vivriti Capital (Tech Hub) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Vivriti Capital (Tech Hub).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Vivriti Capital (Tech Hub).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.vivriticapital.com/careers",
-    "jobUrl": "https://www.vivriticapital.com/careers"
-  },
-  {
-    "id": "job-vivriti-hyd-3",
-    "companyId": "vivriti-hyd",
-    "companyName": "Vivriti Capital (Tech Hub)",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Vivriti",
-    "roleCategory": "Engineering",
-    "industry": "FinTech / SaaS",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "financial-district",
-    "area": "Financial District / Nanakramguda, Hyderabad",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
-    ],
-    "description": "Join Vivriti Capital (Tech Hub)'s Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Vivriti Capital (Tech Hub).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.vivriticapital.com/careers",
-    "jobUrl": "https://www.vivriticapital.com/careers"
+    "applyUrl": "https://www.vivriticapital.com/leadership.html",
+    "jobUrl": "https://www.vivriticapital.com/leadership.html"
   },
   {
     "id": "job-myclassboard-1",
     "companyId": "myclassboard",
     "companyName": "MyClassboard (MCB)",
-    "title": "Interactive Learning Platform Full Stack Engineer - MyClassboard",
+    "title": "Lead Management",
     "roleCategory": "Engineering",
     "industry": "EdTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City / Kondapur, Hyderabad",
     "skills": [
-      "React",
-      "Node.js",
-      "GraphQL",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join MyClassboard (MCB)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at MyClassboard (MCB) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering MyClassboard (MCB).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for MyClassboard (MCB).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://myclassboard.com/careers/",
-    "jobUrl": "https://myclassboard.com/careers/"
+    "applyUrl": "https://myclassboard.com/admission/lead-management/",
+    "jobUrl": "https://myclassboard.com/admission/lead-management/"
   },
   {
     "id": "job-myclassboard-2",
     "companyId": "myclassboard",
     "companyName": "MyClassboard (MCB)",
-    "title": "Adaptive AI Learning & Assessment Specialist - MyClassboard",
+    "title": "Lead Nurturing",
     "roleCategory": "Engineering",
     "industry": "EdTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b924 - \u20b938 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City / Kondapur, Hyderabad",
     "skills": [
-      "Python",
-      "NLP",
-      "PyTorch",
-      "Recommender Systems"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join MyClassboard (MCB)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at MyClassboard (MCB) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering MyClassboard (MCB).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for MyClassboard (MCB).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://myclassboard.com/careers/",
-    "jobUrl": "https://myclassboard.com/careers/"
+    "applyUrl": "https://myclassboard.com/admission/lead-nurturing-management/",
+    "jobUrl": "https://myclassboard.com/admission/lead-nurturing-management/"
   },
   {
     "id": "job-smarterp-1",
@@ -9327,233 +9241,112 @@ export const HYDERABAD_JOBS = [
     "id": "job-verisk-hyd-1",
     "companyId": "verisk-hyd",
     "companyName": "Verisk Hyderabad",
-    "title": "Senior Full Stack Cloud Platform Engineer - Verisk",
+    "title": "Thought Leadership",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Verisk Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Verisk Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Verisk Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Verisk Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.verisk.com/careers/",
-    "jobUrl": "https://www.verisk.com/careers/"
+    "applyUrl": "https://www.verisk.com/blog/",
+    "jobUrl": "https://www.verisk.com/blog/"
   },
   {
     "id": "job-verisk-hyd-2",
     "companyId": "verisk-hyd",
     "companyName": "Verisk Hyderabad",
-    "title": "Lead Distributed Systems & Kafka Architect - Verisk",
+    "title": "Leadership",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Verisk Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Verisk Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Verisk Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Verisk Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.verisk.com/careers/",
-    "jobUrl": "https://www.verisk.com/careers/"
-  },
-  {
-    "id": "job-verisk-hyd-3",
-    "companyId": "verisk-hyd",
-    "companyName": "Verisk Hyderabad",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Verisk",
-    "roleCategory": "Engineering",
-    "industry": "FinTech / SaaS",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "hitec-city",
-    "area": "HITEC City, Hyderabad",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
-    ],
-    "description": "Join Verisk Hyderabad's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Verisk Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.verisk.com/careers/",
-    "jobUrl": "https://www.verisk.com/careers/"
+    "applyUrl": "https://www.verisk.com/company/about/leadership/",
+    "jobUrl": "https://www.verisk.com/company/about/leadership/"
   },
   {
     "id": "job-pega-hyd-1",
     "companyId": "pega-hyd",
     "companyName": "Pegasystems Hyderabad",
-    "title": "Senior Full Stack Cloud Platform Engineer - Pegasystems",
+    "title": "Analyst Reports",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Pegasystems Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Pegasystems Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Pegasystems Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Pegasystems Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.pega.com/about/careers",
-    "jobUrl": "https://www.pega.com/about/careers"
-  },
-  {
-    "id": "job-pega-hyd-2",
-    "companyId": "pega-hyd",
-    "companyName": "Pegasystems Hyderabad",
-    "title": "Lead Distributed Systems & Kafka Architect - Pegasystems",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
-    "postedDaysAgo": 2,
-    "hubId": "hitec-city",
-    "area": "HITEC City, Hyderabad",
-    "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
-    ],
-    "description": "Join Pegasystems Hyderabad's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Pegasystems Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.pega.com/about/careers",
-    "jobUrl": "https://www.pega.com/about/careers"
-  },
-  {
-    "id": "job-pega-hyd-3",
-    "companyId": "pega-hyd",
-    "companyName": "Pegasystems Hyderabad",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Pegasystems",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "hitec-city",
-    "area": "HITEC City, Hyderabad",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
-    ],
-    "description": "Join Pegasystems Hyderabad's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Pegasystems Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.pega.com/about/careers",
-    "jobUrl": "https://www.pega.com/about/careers"
+    "applyUrl": "https://www.pega.com/analyst-reports",
+    "jobUrl": "https://www.pega.com/analyst-reports"
   },
   {
     "id": "job-broadridge-hyd-1",
@@ -9791,117 +9584,38 @@ export const HYDERABAD_JOBS = [
     "id": "job-zinghr-hyd-1",
     "companyId": "zinghr-hyd",
     "companyName": "ZingHR Hyderabad",
-    "title": "Senior Full Stack Cloud Platform Engineer - ZingHR",
+    "title": "Our Leadership",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join ZingHR Hyderabad's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at ZingHR Hyderabad Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering ZingHR Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for ZingHR Hyderabad.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.zinghr.com/careers/",
-    "jobUrl": "https://www.zinghr.com/careers/"
-  },
-  {
-    "id": "job-zinghr-hyd-2",
-    "companyId": "zinghr-hyd",
-    "companyName": "ZingHR Hyderabad",
-    "title": "Lead Distributed Systems & Kafka Architect - ZingHR",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
-    "postedDaysAgo": 2,
-    "hubId": "hitec-city",
-    "area": "HITEC City, Hyderabad",
-    "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
-    ],
-    "description": "Join ZingHR Hyderabad's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering ZingHR Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.zinghr.com/careers/",
-    "jobUrl": "https://www.zinghr.com/careers/"
-  },
-  {
-    "id": "job-zinghr-hyd-3",
-    "companyId": "zinghr-hyd",
-    "companyName": "ZingHR Hyderabad",
-    "title": "Frontend & Micro-UI Design Systems Engineer - ZingHR",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "hitec-city",
-    "area": "HITEC City, Hyderabad",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
-    ],
-    "description": "Join ZingHR Hyderabad's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering ZingHR Hyderabad.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.zinghr.com/careers/",
-    "jobUrl": "https://www.zinghr.com/careers/"
+    "applyUrl": "https://www.zinghr.com/about#our-leadership",
+    "jobUrl": "https://www.zinghr.com/about#our-leadership"
   },
   {
     "id": "job-edutor-tech-1",
@@ -11177,116 +10891,112 @@ export const HYDERABAD_JOBS = [
     "id": "job-tiger-analytics-1",
     "companyId": "tiger-analytics",
     "companyName": "Tiger Analytics",
-    "title": "Lead Generative AI & Foundation Models Specialist - Tiger",
+    "title": "AI Engineering",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b936 - \u20b958 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Python",
-      "PyTorch",
-      "LLMs",
-      "LangChain",
-      "RAG"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Tiger Analytics's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Tiger Analytics Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Tiger Analytics.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Tiger Analytics.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.tigeranalytics.com/careers/",
-    "jobUrl": "https://www.tigeranalytics.com/careers/"
+    "applyUrl": "https://www.tigeranalytics.com/services/differentiate-with-ai-ml/ai-engineering/",
+    "jobUrl": "https://www.tigeranalytics.com/services/differentiate-with-ai-ml/ai-engineering/"
   },
   {
     "id": "job-tiger-analytics-2",
     "companyId": "tiger-analytics",
     "companyName": "Tiger Analytics",
-    "title": "Applied Machine Learning & Computer Vision Engineer - Tiger",
+    "title": "Application Engineering",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b924 - \u20b940 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Python",
-      "OpenCV",
-      "TensorFlow",
-      "FastAPI"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Tiger Analytics's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Tiger Analytics Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Tiger Analytics.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Tiger Analytics.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.tigeranalytics.com/careers/",
-    "jobUrl": "https://www.tigeranalytics.com/careers/"
+    "applyUrl": "https://www.tigeranalytics.com/services/operationalize-insights/application-engineering/",
+    "jobUrl": "https://www.tigeranalytics.com/services/operationalize-insights/application-engineering/"
   },
   {
     "id": "job-tiger-analytics-3",
     "companyId": "tiger-analytics",
     "companyName": "Tiger Analytics",
-    "title": "AI Infrastructure & GPU Acceleration Specialist - Tiger",
+    "title": "Engineer Your Data",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b930 - \u20b950 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 3,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "C++",
-      "CUDA",
-      "Kubernetes",
-      "Linux Kernel"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Tiger Analytics's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Tiger Analytics Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Tiger Analytics.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Tiger Analytics.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.tigeranalytics.com/careers/",
-    "jobUrl": "https://www.tigeranalytics.com/careers/"
+    "applyUrl": "https://www.tigeranalytics.com/services/engineer-your-data/",
+    "jobUrl": "https://www.tigeranalytics.com/services/engineer-your-data/"
   },
   {
     "id": "job-quantiphi-1",
