@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 315
+// Total Jobs: 317
 
 export const HYDERABAD_JOBS = [
   {
@@ -2573,7 +2573,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Leadership",
+    "title": "Facilities Manager",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2603,8 +2603,82 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d",
-    "jobUrl": "https://www.zelis.com/company/leadership/?__hstc=753710.9ee21a3dd93e7d0d9b59f14b3781a42e.1772021680714.1772021680714.1772021680714.1&__hssc=753710.1.1772021680714&__hsfp=07c671464c26e8c2878a9d0e7ad15e7d"
+    "applyUrl": "https://careers.zelis.com/us/en/job/P-100007/Facilities-Manager",
+    "jobUrl": "https://careers.zelis.com/us/en/job/P-100007/Facilities-Manager"
+  },
+  {
+    "id": "job-zelis-3",
+    "companyId": "zelis",
+    "companyName": "Zelis",
+    "title": "Contract Specialist",
+    "roleCategory": "Engineering",
+    "industry": "FinTech / SaaS",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 3,
+    "hubId": "financial-district",
+    "area": "Financial District, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at Zelis Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for Zelis.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://careers.zelis.com/us/en/job/P-100008/Contract-Specialist",
+    "jobUrl": "https://careers.zelis.com/us/en/job/P-100008/Contract-Specialist"
+  },
+  {
+    "id": "job-zelis-4",
+    "companyId": "zelis",
+    "companyName": "Zelis",
+    "title": "Senior BI & Analytics Manager",
+    "roleCategory": "Engineering",
+    "industry": "FinTech / SaaS",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 4,
+    "hubId": "financial-district",
+    "area": "Financial District, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at Zelis Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for Zelis.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://careers.zelis.com/us/en/job/P-100012/Senior-BI-Analytics-Manager",
+    "jobUrl": "https://careers.zelis.com/us/en/job/P-100012/Senior-BI-Analytics-Manager"
   },
   {
     "id": "job-solenis-1",
@@ -2795,7 +2869,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-dazn-4",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Conversational Developer",
+    "title": "Brand Manager",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2825,8 +2899,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/9f46a2fa-ca7a-4593-9d3a-51a371fbea38",
-    "jobUrl": "https://careers.dazn.com/en/postings/9f46a2fa-ca7a-4593-9d3a-51a371fbea38"
+    "applyUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2",
+    "jobUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2"
   },
   {
     "id": "job-thomson-reuters-1",
