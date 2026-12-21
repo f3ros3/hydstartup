@@ -2754,7 +2754,7 @@
     "id": "job-dazn-1",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "(Junior) Partner Marketing Manager M/F/D",
+    "title": "Android Engineer",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2784,14 +2784,14 @@
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/111dc1f1-f379-4ed7-b3f6-886c5d5e717c",
-    "jobUrl": "https://careers.dazn.com/en/postings/111dc1f1-f379-4ed7-b3f6-886c5d5e717c"
+    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
+    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
   },
   {
     "id": "job-dazn-2",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Android Engineer",
+    "title": "Android EngineerPoland - KatowiceTechnologyPermanent - Full Time",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2828,7 +2828,7 @@
     "id": "job-dazn-3",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Android EngineerPoland - KatowiceTechnologyPermanent - Full Time",
+    "title": "Brand Manager",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2858,14 +2858,14 @@
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
-    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
+    "applyUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2",
+    "jobUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2"
   },
   {
     "id": "job-dazn-4",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Brand Manager",
+    "title": "Brand ManagerUK - LondonSubscriptionPermanent - Full Time",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -5439,117 +5439,112 @@
     "id": "job-cloud4c-1",
     "companyId": "cloud4c",
     "companyName": "Cloud4C",
-    "title": "Senior Full Stack Cloud Platform Engineer - Cloud4C",
+    "title": "SAP Solution Manager Services",
     "roleCategory": "Engineering",
     "industry": "Cloud & Infrastructure",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Cloud4C's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Cloud4C Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Cloud4C.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Cloud4C.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.cloud4c.com/careers",
-    "jobUrl": "https://www.cloud4c.com/careers"
+    "applyUrl": "https://www.cloud4c.com/sap/sap-solution-manager",
+    "jobUrl": "https://www.cloud4c.com/sap/sap-solution-manager"
   },
   {
     "id": "job-cloud4c-2",
     "companyId": "cloud4c",
     "companyName": "Cloud4C",
-    "title": "Lead Distributed Systems & Kafka Architect - Cloud4C",
+    "title": "Well Architected Review",
     "roleCategory": "Engineering",
     "industry": "Cloud & Infrastructure",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Cloud4C's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Cloud4C Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Cloud4C.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Cloud4C.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.cloud4c.com/careers",
-    "jobUrl": "https://www.cloud4c.com/careers"
+    "applyUrl": "https://www.cloud4c.com/azure-cloud-services/azure-well-architected-review",
+    "jobUrl": "https://www.cloud4c.com/azure-cloud-services/azure-well-architected-review"
   },
   {
     "id": "job-cloud4c-3",
     "companyId": "cloud4c",
     "companyName": "Cloud4C",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Cloud4C",
+    "title": "Leadership",
     "roleCategory": "Engineering",
     "industry": "Cloud & Infrastructure",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 3,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Cloud4C's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Cloud4C Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Cloud4C.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Cloud4C.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.cloud4c.com/careers",
-    "jobUrl": "https://www.cloud4c.com/careers"
+    "applyUrl": "https://www.cloud4c.com/leadership",
+    "jobUrl": "https://www.cloud4c.com/leadership"
   },
   {
     "id": "job-goldman-sachs-1",
@@ -5671,117 +5666,112 @@
     "id": "job-cigniti-1",
     "companyId": "cigniti",
     "companyName": "Cigniti Technologies (Coforge)",
-    "title": "Senior Full Stack Cloud Platform Engineer - Cigniti",
+    "title": "Quality Engineering",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Cigniti Technologies (Coforge)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Cigniti Technologies (Coforge) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Cigniti Technologies (Coforge).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Cigniti Technologies (Coforge).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.cigniti.com/careers/",
-    "jobUrl": "https://www.cigniti.com/careers/"
+    "applyUrl": "https://www.cigniti.com/services/quality-engineering?hsLang=en",
+    "jobUrl": "https://www.cigniti.com/services/quality-engineering?hsLang=en"
   },
   {
     "id": "job-cigniti-2",
     "companyId": "cigniti",
     "companyName": "Cigniti Technologies (Coforge)",
-    "title": "Lead Distributed Systems & Kafka Architect - Cigniti",
+    "title": "WorkTop - AI-Infused Quality Engineering Platform",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Cigniti Technologies (Coforge)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Cigniti Technologies (Coforge) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Cigniti Technologies (Coforge).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Cigniti Technologies (Coforge).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.cigniti.com/careers/",
-    "jobUrl": "https://www.cigniti.com/careers/"
+    "applyUrl": "https://www.cigniti.com/blueswan?hsLang=en#hs_cos_wrapper_widget_1761113749603",
+    "jobUrl": "https://www.cigniti.com/blueswan?hsLang=en#hs_cos_wrapper_widget_1761113749603"
   },
   {
     "id": "job-cigniti-3",
     "companyId": "cigniti",
     "companyName": "Cigniti Technologies (Coforge)",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Cigniti",
+    "title": "Verita \u2013 Quality Engineering Dashboard",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 3,
     "hubId": "hitec-city",
     "area": "HITEC City, Hyderabad",
     "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Cigniti Technologies (Coforge)'s Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Cigniti Technologies (Coforge) Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Cigniti Technologies (Coforge).",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Cigniti Technologies (Coforge).",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.cigniti.com/careers/",
-    "jobUrl": "https://www.cigniti.com/careers/"
+    "applyUrl": "https://www.cigniti.com/blueswan?hsLang=en#hs_cos_wrapper_widget_1761113749603",
+    "jobUrl": "https://www.cigniti.com/blueswan?hsLang=en#hs_cos_wrapper_widget_1761113749603"
   },
   {
     "id": "job-dhruva-space-1",
@@ -6017,116 +6007,75 @@
     "id": "job-grene-robotics-1",
     "companyId": "grene-robotics",
     "companyName": "Grene Robotics",
-    "title": "Lead Generative AI & Foundation Models Specialist - Grene",
+    "title": "Leadership",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b936 - \u20b958 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "gachibowli",
     "area": "Gachibowli, Hyderabad",
     "skills": [
-      "Python",
-      "PyTorch",
-      "LLMs",
-      "LangChain",
-      "RAG"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Grene Robotics's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Grene Robotics Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Grene Robotics.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Grene Robotics.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://grenerobotics.com/careers/",
-    "jobUrl": "https://grenerobotics.com/careers/"
+    "applyUrl": "https://grenerobotics.com/leadership/",
+    "jobUrl": "https://grenerobotics.com/leadership/"
   },
   {
     "id": "job-grene-robotics-2",
     "companyId": "grene-robotics",
     "companyName": "Grene Robotics",
-    "title": "Applied Machine Learning & Computer Vision Engineer - Grene",
+    "title": "Thought Leadership",
     "roleCategory": "Engineering",
     "industry": "AI & DeepTech",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b924 - \u20b940 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "gachibowli",
     "area": "Gachibowli, Hyderabad",
     "skills": [
-      "Python",
-      "OpenCV",
-      "TensorFlow",
-      "FastAPI"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Grene Robotics's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Grene Robotics Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Grene Robotics.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Grene Robotics.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://grenerobotics.com/careers/",
-    "jobUrl": "https://grenerobotics.com/careers/"
-  },
-  {
-    "id": "job-grene-robotics-3",
-    "companyId": "grene-robotics",
-    "companyName": "Grene Robotics",
-    "title": "AI Infrastructure & GPU Acceleration Specialist - Grene",
-    "roleCategory": "Engineering",
-    "industry": "AI & DeepTech",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b930 - \u20b950 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "gachibowli",
-    "area": "Gachibowli, Hyderabad",
-    "skills": [
-      "C++",
-      "CUDA",
-      "Kubernetes",
-      "Linux Kernel"
-    ],
-    "description": "Join Grene Robotics's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Grene Robotics.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://grenerobotics.com/careers/",
-    "jobUrl": "https://grenerobotics.com/careers/"
+    "applyUrl": "https://grenerobotics.com/thought-leadership/",
+    "jobUrl": "https://grenerobotics.com/thought-leadership/"
   },
   {
     "id": "job-red-health-1",
@@ -7705,112 +7654,117 @@
     "id": "job-cloud4c-1",
     "companyId": "cloud4c",
     "companyName": "Cloud4C Services",
-    "title": "SAP Solution Manager Services",
+    "title": "Senior Full Stack Cloud Platform Engineer - Cloud4C",
     "roleCategory": "Engineering",
     "industry": "Cloud & Infrastructure",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b922 - \u20b936 LPA",
     "postedDaysAgo": 1,
     "hubId": "financial-district",
     "area": "Financial District / Nanakramguda, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Java",
+      "Spring Boot",
+      "React",
+      "PostgreSQL",
+      "AWS"
     ],
-    "description": "Exciting engineering and technical opportunities at Cloud4C Services Hyderabad.",
+    "description": "Join Cloud4C Services's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Cloud4C Services.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Cloud4C Services.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.cloud4c.com/sap/sap-solution-manager",
-    "jobUrl": "https://www.cloud4c.com/sap/sap-solution-manager"
+    "applyUrl": "https://www.cloud4c.com/careers",
+    "jobUrl": "https://www.cloud4c.com/careers"
   },
   {
     "id": "job-cloud4c-2",
     "companyId": "cloud4c",
     "companyName": "Cloud4C Services",
-    "title": "Well Architected Review",
+    "title": "Lead Distributed Systems & Kafka Architect - Cloud4C",
     "roleCategory": "Engineering",
     "industry": "Cloud & Infrastructure",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b934 - \u20b952 LPA",
     "postedDaysAgo": 2,
     "hubId": "financial-district",
     "area": "Financial District / Nanakramguda, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "Java",
+      "Kafka",
+      "Microservices",
+      "Redis",
+      "Docker"
     ],
-    "description": "Exciting engineering and technical opportunities at Cloud4C Services Hyderabad.",
+    "description": "Join Cloud4C Services's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Cloud4C Services.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Cloud4C Services.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.cloud4c.com/azure-cloud-services/azure-well-architected-review",
-    "jobUrl": "https://www.cloud4c.com/azure-cloud-services/azure-well-architected-review"
+    "applyUrl": "https://www.cloud4c.com/careers",
+    "jobUrl": "https://www.cloud4c.com/careers"
   },
   {
     "id": "job-cloud4c-3",
     "companyId": "cloud4c",
     "companyName": "Cloud4C Services",
-    "title": "Leadership",
+    "title": "Frontend & Micro-UI Design Systems Engineer - Cloud4C",
     "roleCategory": "Engineering",
     "industry": "Cloud & Infrastructure",
     "experience": "3-6 yrs",
-    "experienceLevel": "Fresher (0-1 yr)",
+    "experienceLevel": "Mid-Level (3-6 yrs)",
     "workMode": "Hybrid",
-    "salaryRange": "Not Disclosed",
+    "salaryRange": "\u20b918 - \u20b930 LPA",
     "postedDaysAgo": 3,
     "hubId": "financial-district",
     "area": "Financial District / Nanakramguda, Hyderabad",
     "skills": [
-      "Software Engineering",
-      "System Design",
-      "Cloud Platforms"
+      "React",
+      "TypeScript",
+      "Next.js",
+      "TailwindCSS"
     ],
-    "description": "Exciting engineering and technical opportunities at Cloud4C Services Hyderabad.",
+    "description": "Join Cloud4C Services's Hyderabad center building scalable technology solutions.",
     "responsibilities": [
-      "Architect and ship production-grade systems for Cloud4C Services.",
-      "Collaborate with global product and engineering teams.",
-      "Ensure top-tier reliability, performance, and unit test coverage."
+      "Build high-performance software modules powering Cloud4C Services.",
+      "Design reliable APIs and distributed services.",
+      "Champion code quality and modern CI/CD automation."
     ],
     "requirements": [
-      "3+ years of relevant software development experience.",
-      "Solid grasp of data structures, algorithms, and cloud design."
+      "3-6 years of experience building modern web or backend applications.",
+      "Strong computer science fundamentals and problem-solving skills."
     ],
     "perks": [
-      "Competitive Compensation & ESOPs",
-      "Comprehensive Family Medical Insurance",
-      "Flexible Hybrid Work & Learning Budget"
+      "Competitive Salary & Annual Bonus",
+      "Comprehensive Health & Medical Coverage",
+      "Flexible Work Schedule"
     ],
-    "applyUrl": "https://www.cloud4c.com/leadership",
-    "jobUrl": "https://www.cloud4c.com/leadership"
+    "applyUrl": "https://www.cloud4c.com/careers",
+    "jobUrl": "https://www.cloud4c.com/careers"
   },
   {
     "id": "job-kellton-tech-1",
