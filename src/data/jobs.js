@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 318
+// Total Jobs: 319
 
 export const HYDERABAD_JOBS = [
   {
@@ -2790,7 +2790,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-dazn-1",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Android Engineer",
+    "title": "Advertising Operations Campaign Manager",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2820,14 +2820,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
-    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
+    "applyUrl": "https://careers.dazn.com/en/postings/c23f8244-8d83-4311-93a8-6ae77967a9b1",
+    "jobUrl": "https://careers.dazn.com/en/postings/c23f8244-8d83-4311-93a8-6ae77967a9b1"
   },
   {
     "id": "job-dazn-2",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Android EngineerPoland - KatowiceTechnologyPermanent - Full Time",
+    "title": "Advertising Operations Campaign ManagerUK - Leeds MediaPermanent - Full Time",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2857,14 +2857,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
-    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
+    "applyUrl": "https://careers.dazn.com/en/postings/c23f8244-8d83-4311-93a8-6ae77967a9b1",
+    "jobUrl": "https://careers.dazn.com/en/postings/c23f8244-8d83-4311-93a8-6ae77967a9b1"
   },
   {
     "id": "job-dazn-3",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Brand Manager",
+    "title": "Android Engineer",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2894,14 +2894,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2",
-    "jobUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2"
+    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
+    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
   },
   {
     "id": "job-dazn-4",
     "companyId": "dazn",
     "companyName": "DAZN Tech Hub",
-    "title": "Brand ManagerUK - LondonSubscriptionPermanent - Full Time",
+    "title": "Android EngineerPoland - KatowiceTechnologyPermanent - Full Time",
     "roleCategory": "Engineering",
     "industry": "Gaming & Media",
     "experience": "3-6 yrs",
@@ -2931,8 +2931,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2",
-    "jobUrl": "https://careers.dazn.com/en/postings/08f8f668-413d-4c88-bedf-c8b45fa7efd2"
+    "applyUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d",
+    "jobUrl": "https://careers.dazn.com/en/postings/2c8d4f6c-6249-4dca-9007-10eb0d549d4d"
   },
   {
     "id": "job-thomson-reuters-1",
@@ -3897,7 +3897,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-valuemomentum-2",
     "companyId": "valuemomentum",
     "companyName": "ValueMomentum",
-    "title": "Analyst Reports",
+    "title": "Analyst Recognition",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -3905,6 +3905,43 @@ export const HYDERABAD_JOBS = [
     "workMode": "Hybrid",
     "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
+    "hubId": "financial-district",
+    "area": "Financial District, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at ValueMomentum Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for ValueMomentum.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://www.valuemomentum.com/company/analyst-recognition/",
+    "jobUrl": "https://www.valuemomentum.com/company/analyst-recognition/"
+  },
+  {
+    "id": "job-valuemomentum-3",
+    "companyId": "valuemomentum",
+    "companyName": "ValueMomentum",
+    "title": "Analyst Reports",
+    "roleCategory": "Engineering",
+    "industry": "FinTech / SaaS",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 3,
     "hubId": "financial-district",
     "area": "Financial District, Hyderabad",
     "skills": [
