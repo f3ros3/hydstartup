@@ -726,66 +726,87 @@ html.light .uiverse-button:hover .uiverse-button__icon-wrapper {
   opacity: 1;
 }
 
-/* iOS 26 Floating Liquid-Glass Tab Bar */
+/* iOS 26 Floating Liquid-Glass Tab Bar (Top-Center Sticky) */
 .ios-floating-bar {
-  --accent: oklch(0.64 0.2 265);
-  position: fixed;
-  left: 50%;
-  bottom: 20px;
-  transform: translateX(-50%);
-  z-index: 45;
-  display: flex;
+  --accent: linear-gradient(135deg, #9333ea 0%, #c026d3 100%);
+  position: relative;
+  display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 8px 12px;
+  padding: 6px 8px;
   max-width: calc(100vw - 20px);
   border-radius: 999px;
   isolation: isolate;
-  background: color-mix(in oklab, white 16%, transparent);
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: color-mix(in oklab, #140729 76%, transparent);
+  border: 1px solid rgba(192, 132, 252, 0.35);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.55),
-    0 20px 44px -20px rgba(0, 0, 0, 0.6);
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 16px 36px -14px rgba(0, 0, 0, 0.65);
   backdrop-filter: blur(24px) saturate(180%);
   -webkit-backdrop-filter: blur(24px) saturate(180%);
-  transition: padding 0.45s cubic-bezier(0.34, 1.4, 0.5, 1), gap 0.45s;
+  transition: padding 0.4s cubic-bezier(0.34, 1.4, 0.5, 1), gap 0.4s;
 }
 
 html.light .ios-floating-bar {
-  background: color-mix(in oklab, #1e1b4b 58%, transparent);
+  background: color-mix(in oklab, #1e1b4b 62%, transparent);
   border: 1px solid rgba(255, 255, 255, 0.45);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 20px 44px -18px rgba(15, 23, 42, 0.45);
+    0 16px 36px -14px rgba(15, 23, 42, 0.45);
+}
+
+.ios-floating-active-pill {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  z-index: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 6px 18px -4px rgba(168, 85, 247, 0.65);
+  pointer-events: none;
+  will-change: transform, width;
+  transition:
+    transform 0.45s cubic-bezier(0.34, 1.35, 0.5, 1),
+    width 0.45s cubic-bezier(0.34, 1.35, 0.5, 1),
+    opacity 0.2s ease;
 }
 
 .ios-floating-tab {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 44px;
-  padding: 0 14px;
+  min-height: 40px;
+  padding: 0 15px;
   border-radius: 999px;
   border: 0;
   background: transparent;
-  color: #fff;
+  color: rgba(241, 245, 249, 0.78);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
-  transition: background 0.25s, transform 0.2s, padding 0.45s cubic-bezier(0.34, 1.4, 0.5, 1);
+  transition: color 0.25s, background 0.25s, padding 0.4s cubic-bezier(0.34, 1.4, 0.5, 1), gap 0.4s;
 }
 
 @media (max-width: 480px) {
   .ios-floating-bar {
     gap: 3px;
-    padding: 6px 8px;
-    bottom: 14px;
+    padding: 5px 6px;
+  }
+
+  .ios-floating-active-pill {
+    top: 5px;
+    bottom: 5px;
   }
 
   .ios-floating-tab {
     gap: 5px;
-    min-height: 40px;
+    min-height: 38px;
     padding: 0 10px;
     font-size: 12px;
   }
@@ -798,34 +819,80 @@ html.light .ios-floating-bar {
   line-height: 1;
 }
 
+.ios-floating-ico svg {
+  transition: transform 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.ios-floating-tab[aria-current='page'] .ios-floating-ico svg {
+  transform: translateY(-1px) scale(1.08);
+}
+
+.nv-ico[data-fx='pop'] svg {
+  animation: nvPop 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+@keyframes nvPop {
+  0% { transform: scale(0.72); }
+  60% { transform: scale(1.22); }
+  100% { transform: translateY(-1px) scale(1.08); }
+}
+
+.nv-ico[data-fx='spin'] svg {
+  animation: nvSpin 0.9s cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+@keyframes nvSpin {
+  0% { transform: perspective(80px) rotateY(0); }
+  100% { transform: perspective(80px) rotateY(360deg) translateY(-1px) scale(1.08); }
+}
+
+.nv-ico[data-fx='glow'] svg {
+  animation: nvHop 0.75s cubic-bezier(0.3, 1.4, 0.5, 1) both;
+  transform-origin: 50% 100%;
+}
+@keyframes nvHop {
+  0% { transform: none; }
+  30% { transform: translateY(-5px) scale(1.04, 0.96); }
+  55% { transform: translateY(0) scale(1.12, 0.88); }
+  75% { transform: translateY(-2px) scale(0.98, 1.04); }
+  100% { transform: translateY(-1px) scale(1.08); }
+}
+
+.nv-ico[data-fx='wave'] svg {
+  animation: nvWave 0.85s ease-in-out both;
+  transform-origin: 50% 92%;
+}
+@keyframes nvWave {
+  0% { transform: none; }
+  20% { transform: rotate(-15deg); }
+  40% { transform: rotate(12deg); }
+  60% { transform: rotate(-8deg); }
+  80% { transform: rotate(4deg); }
+  100% { transform: translateY(-1px) scale(1.08); }
+}
+
 .ios-floating-lbl {
   max-width: 96px;
   overflow: hidden;
   white-space: nowrap;
   opacity: 1;
-  transition: max-width 0.45s cubic-bezier(0.34, 1.4, 0.5, 1), opacity 0.3s;
+  transition: max-width 0.4s cubic-bezier(0.34, 1.4, 0.5, 1), opacity 0.25s;
 }
 
 .ios-floating-tab[aria-current='page'] {
-  background: var(--accent);
-  box-shadow: 0 6px 16px -6px color-mix(in oklab, var(--accent) 70%, transparent);
+  color: #ffffff;
 }
 
-.ios-floating-tab:hover {
-  background: rgba(255, 255, 255, 0.18);
-}
-
-.ios-floating-tab[aria-current='page']:hover {
-  background: var(--accent);
+.ios-floating-tab:not([aria-current='page']):hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
 }
 
 .ios-floating-tab:focus-visible {
-  outline: 3px solid #fff;
+  outline: 2px solid #c084fc;
   outline-offset: 2px;
 }
 
 .ios-floating-bar.is-compact {
-  padding: 8px;
+  padding: 6px;
   gap: 2px;
 }
 
@@ -843,7 +910,10 @@ html.light .ios-floating-bar {
 @media (prefers-reduced-motion: reduce) {
   .ios-floating-bar,
   .ios-floating-lbl,
-  .ios-floating-tab {
+  .ios-floating-tab,
+  .ios-floating-active-pill,
+  .nv-ico svg {
+    animation: none !important;
     transition: none;
   }
 }

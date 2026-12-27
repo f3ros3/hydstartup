@@ -710,7 +710,7 @@ export default function App() {
         {viewMode === 'split' && (
           <div 
             ref={splitContainerRef}
-            className="relative max-w-6xl mx-auto flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[510px] xl:h-[530px] min-h-0 select-none"
+            className="relative w-full flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[500px] xl:h-[540px] min-h-0 select-none"
           >
             
             {/* Left Pane: Interactive Hyderabad Map (Adjustable Width on Desktop / Full Width Top on Mobile) */}
