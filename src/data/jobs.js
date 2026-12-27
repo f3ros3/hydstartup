@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 319
+// Total Jobs: 318
 
 export const HYDERABAD_JOBS = [
   {
@@ -423,117 +423,75 @@ export const HYDERABAD_JOBS = [
     "id": "job-keka-hr-1",
     "companyId": "keka-hr",
     "companyName": "Keka HR",
-    "title": "Senior Full Stack Cloud Platform Engineer - Keka",
+    "title": "CHRO\n                                                 People leaders",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b922 - \u20b936 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 1,
     "hubId": "gachibowli",
     "area": "Gachibowli, Hyderabad",
     "skills": [
-      "Java",
-      "Spring Boot",
-      "React",
-      "PostgreSQL",
-      "AWS"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Keka HR's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Keka HR Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Keka HR.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Keka HR.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.keka.com/careers",
-    "jobUrl": "https://www.keka.com/careers"
+    "applyUrl": "https://www.keka.com/us/hr-software-for-chros",
+    "jobUrl": "https://www.keka.com/us/hr-software-for-chros"
   },
   {
     "id": "job-keka-hr-2",
     "companyId": "keka-hr",
     "companyName": "Keka HR",
-    "title": "Lead Distributed Systems & Kafka Architect - Keka",
+    "title": "CFO\n                                                 Finance leaders",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
+    "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
-    "salaryRange": "\u20b934 - \u20b952 LPA",
+    "salaryRange": "Not Disclosed",
     "postedDaysAgo": 2,
     "hubId": "gachibowli",
     "area": "Gachibowli, Hyderabad",
     "skills": [
-      "Java",
-      "Kafka",
-      "Microservices",
-      "Redis",
-      "Docker"
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
     ],
-    "description": "Join Keka HR's Hyderabad center building scalable technology solutions.",
+    "description": "Exciting engineering and technical opportunities at Keka HR Hyderabad.",
     "responsibilities": [
-      "Build high-performance software modules powering Keka HR.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
+      "Architect and ship production-grade systems for Keka HR.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
     ],
     "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
     ],
     "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.keka.com/careers",
-    "jobUrl": "https://www.keka.com/careers"
-  },
-  {
-    "id": "job-keka-hr-3",
-    "companyId": "keka-hr",
-    "companyName": "Keka HR",
-    "title": "Frontend & Micro-UI Design Systems Engineer - Keka",
-    "roleCategory": "Engineering",
-    "industry": "SaaS / Enterprise",
-    "experience": "3-6 yrs",
-    "experienceLevel": "Mid-Level (3-6 yrs)",
-    "workMode": "Hybrid",
-    "salaryRange": "\u20b918 - \u20b930 LPA",
-    "postedDaysAgo": 3,
-    "hubId": "gachibowli",
-    "area": "Gachibowli, Hyderabad",
-    "skills": [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "TailwindCSS"
-    ],
-    "description": "Join Keka HR's Hyderabad center building scalable technology solutions.",
-    "responsibilities": [
-      "Build high-performance software modules powering Keka HR.",
-      "Design reliable APIs and distributed services.",
-      "Champion code quality and modern CI/CD automation."
-    ],
-    "requirements": [
-      "3-6 years of experience building modern web or backend applications.",
-      "Strong computer science fundamentals and problem-solving skills."
-    ],
-    "perks": [
-      "Competitive Salary & Annual Bonus",
-      "Comprehensive Health & Medical Coverage",
-      "Flexible Work Schedule"
-    ],
-    "applyUrl": "https://www.keka.com/careers",
-    "jobUrl": "https://www.keka.com/careers"
+    "applyUrl": "https://www.keka.com/hr-software-for-cfos",
+    "jobUrl": "https://www.keka.com/hr-software-for-cfos"
   },
   {
     "id": "job-dhruva-space-1",
@@ -2605,7 +2563,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Service Reliability Specialist",
+    "title": "Specialist - Clinical Review",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2635,14 +2593,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111846/Specialist-Clinical-Review",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111846/Specialist-Clinical-Review"
   },
   {
     "id": "job-zelis-3",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Manager, Provider Dispute Resolution",
+    "title": "Business Analyst",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2672,8 +2630,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111742/Business-Analyst",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111742/Business-Analyst"
   },
   {
     "id": "job-zelis-4",
