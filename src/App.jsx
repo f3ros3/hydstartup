@@ -710,12 +710,12 @@ export default function App() {
         {viewMode === 'split' && (
           <div 
             ref={splitContainerRef}
-            className="relative w-full flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[calc(100vh-200px)] lg:min-h-[600px] xl:min-h-[660px] select-none"
+            className="relative w-full max-w-[1360px] mx-auto flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[560px] xl:h-[590px] min-h-0 select-none"
           >
             
             {/* Left Pane: Interactive Hyderabad Map (Adjustable Width on Desktop / Full Width Top on Mobile) */}
             <div 
-              className={`h-[380px] sm:h-[440px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
+              className={`h-[340px] sm:h-[400px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
                 isDraggingSplit ? 'duration-0 pointer-events-none' : 'transition-[width] duration-150'
               }`}
               style={{ width: isDesktop ? `${splitRatio}%` : '100%' }}
