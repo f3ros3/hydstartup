@@ -646,7 +646,7 @@ export default function App() {
   }, [allJobs, bookmarkedIds]);
 
   return (
-    <div className="relative min-h-screen flex flex-col font-sans overflow-x-hidden">
+    <div className="relative min-h-screen flex flex-col font-sans overflow-x-clip">
 
       {/* GPU-composited animated gradient background shared across entire site & footer */}
       <div className="animated-bg-layer" aria-hidden="true" />
@@ -710,12 +710,12 @@ export default function App() {
         {viewMode === 'split' && (
           <div 
             ref={splitContainerRef}
-            className="relative w-full flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[500px] xl:h-[540px] min-h-0 select-none"
+            className="relative w-full flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[calc(100vh-200px)] lg:min-h-[600px] xl:min-h-[660px] select-none"
           >
             
             {/* Left Pane: Interactive Hyderabad Map (Adjustable Width on Desktop / Full Width Top on Mobile) */}
             <div 
-              className={`h-[300px] sm:h-[360px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
+              className={`h-[380px] sm:h-[440px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
                 isDraggingSplit ? 'duration-0 pointer-events-none' : 'transition-[width] duration-150'
               }`}
               style={{ width: isDesktop ? `${splitRatio}%` : '100%' }}
