@@ -140,7 +140,7 @@ export default function JobCard({
             <AnimatedApplyButton
               href={job.applyUrl || getRealtimeApplyUrl(job, comp)}
               size="sm"
-              color="#059669"
+              color="#7C3AED"
             >
               Apply
             </AnimatedApplyButton>

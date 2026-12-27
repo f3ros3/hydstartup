@@ -1,39 +1,15 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Compass,
   Map as MapIcon,
   Briefcase,
   Building2
 } from 'lucide-react';
+import { LiquidNavbar } from './ui/liquid-glass-navbar';
 
-const TABS = [
-  {
-    id: 'split',
-    label: 'Split View',
-    ariaLabel: 'Switch to Split Map and Startups View',
-    Icon: Compass
-  },
-  {
-    id: 'map',
-    label: 'Full Map',
-    ariaLabel: 'Switch to Full Map View',
-    Icon: MapIcon
-  },
-  {
-    id: 'jobs',
-    label: 'Jobs Board',
-    ariaLabel: 'Switch to Jobs Board View',
-    Icon: Briefcase
-  },
-  {
-    id: 'companies',
-    label: 'Directory',
-    ariaLabel: 'Switch to Directory View',
-    Icon: Building2
-  }
-];
+const TAB_MODES = ['split', 'map', 'jobs', 'companies'];
 
-export default function FloatingTabBar({ viewMode, setViewMode }) {
+export default function FloatingTabBar({ viewMode, setViewMode, isDark = true }) {
   const [isCompact, setIsCompact] = useState(false);
 
   useEffect(() => {
@@ -60,33 +36,53 @@ export default function FloatingTabBar({ viewMode, setViewMode }) {
     };
   }, []);
 
+  const items = useMemo(
+    () => [
+      {
+        label: 'Split View',
+        icon: <Compass className="w-[18px] h-[18px]" />,
+        fx: 'spin'
+      },
+      {
+        label: 'Full Map',
+        icon: <MapIcon className="w-[18px] h-[18px]" />,
+        fx: 'pop'
+      },
+      {
+        label: 'Jobs Board',
+        icon: <Briefcase className="w-[18px] h-[18px]" />,
+        fx: 'glow'
+      },
+      {
+        label: 'Directory',
+        icon: <Building2 className="w-[18px] h-[18px]" />,
+        fx: 'wave'
+      }
+    ],
+    []
+  );
+
+  const activeIndex = Math.max(0, TAB_MODES.indexOf(viewMode));
   const expand = () => setIsCompact(false);
 
   return (
-    <nav
-      className={`ios-floating-bar ${isCompact ? 'is-compact' : ''}`}
-      aria-label="Primary View Navigation"
-      onPointerEnter={expand}
-      onFocusCapture={expand}
-    >
-      {TABS.map(({ id, label, ariaLabel, Icon }) => {
-        const isActive = viewMode === id;
-        return (
-          <button
-            key={id}
-            type="button"
-            onClick={() => setViewMode(id)}
-            aria-current={isActive ? 'page' : undefined}
-            aria-label={ariaLabel}
-            className="ios-floating-tab"
-          >
-            <span className="ios-floating-ico" aria-hidden="true">
-              <Icon className="w-[18px] h-[18px] shrink-0" />
-            </span>
-            <span className="ios-floating-lbl">{label}</span>
-          </button>
-        );
-      })}
-    </nav>
+    <div className="sticky top-3 z-40 w-full flex justify-center pointer-events-none py-2">
+      <div
+        className="pointer-events-auto"
+        onPointerEnter={expand}
+        onFocusCapture={expand}
+      >
+        <LiquidNavbar
+          items={items}
+          active={activeIndex}
+          onChange={(index) => {
+            const nextMode = TAB_MODES[index];
+            if (nextMode) setViewMode(nextMode);
+          }}
+          tone={isDark ? 'dark' : 'light'}
+          compact={isCompact}
+        />
+      </div>
+    </div>
   );
 }

@@ -646,7 +646,7 @@ export default function App() {
   }, [allJobs, bookmarkedIds]);
 
   return (
-    <div className="relative min-h-screen flex flex-col font-sans overflow-x-hidden pb-20">
+    <div className="relative min-h-screen flex flex-col font-sans overflow-x-hidden">
 
       {/* GPU-composited animated gradient background shared across entire site & footer */}
       <div className="animated-bg-layer" aria-hidden="true" />
@@ -662,6 +662,13 @@ export default function App() {
         onOpenAnalytics={() => setIsAnalyticsModalOpen(true)}
         isDark={isDark}
         onToggleTheme={handleToggleTheme}
+      />
+
+      {/* Top-Center Floating Liquid-Glass Navbar (compacts to 4 icons on scroll) */}
+      <FloatingTabBar
+        viewMode={viewMode}
+        setViewMode={handleSetViewMode}
+        isDark={isDark}
       />
 
       {/* Filter & Search Bar with Integrated Tech Hub Dropdown */}
@@ -703,12 +710,12 @@ export default function App() {
         {viewMode === 'split' && (
           <div 
             ref={splitContainerRef}
-            className="relative flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[460px] xl:h-[500px] min-h-0 select-none"
+            className="relative max-w-6xl mx-auto flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[510px] xl:h-[530px] min-h-0 select-none"
           >
             
             {/* Left Pane: Interactive Hyderabad Map (Adjustable Width on Desktop / Full Width Top on Mobile) */}
             <div 
-              className={`h-[280px] sm:h-[340px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
+              className={`h-[300px] sm:h-[360px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
                 isDraggingSplit ? 'duration-0 pointer-events-none' : 'transition-[width] duration-150'
               }`}
               style={{ width: isDesktop ? `${splitRatio}%` : '100%' }}
@@ -1039,11 +1046,6 @@ export default function App() {
       />
 
       {/* Modals */}
-      <FloatingTabBar
-        viewMode={viewMode}
-        setViewMode={handleSetViewMode}
-      />
-
       <JobDetailsModal
         job={selectedJob}
         company={selectedJob ? companyMap[selectedJob.companyId] : null}
