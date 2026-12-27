@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import Navbar from './components/Navbar';
+import FloatingTabBar from './components/FloatingTabBar';
 import HubPills from './components/HubPills';
 import FilterBar from './components/FilterBar';
 import MapView from './components/MapView';
@@ -151,7 +152,7 @@ export default function App() {
   }, []);
 
   // Adjustable Split Pane Ratio (Map Width %)
-  const [splitRatio, setSplitRatio] = useState(58); // Default 58% Map, 42% Jobs
+  const [splitRatio, setSplitRatio] = useState(52); // Default 52% Map, 48% Companies
   const [isDraggingSplit, setIsDraggingSplit] = useState(false);
   const splitContainerRef = useRef(null);
 
@@ -645,7 +646,7 @@ export default function App() {
   }, [allJobs, bookmarkedIds]);
 
   return (
-    <div className="relative min-h-screen flex flex-col font-sans overflow-x-hidden">
+    <div className="relative min-h-screen flex flex-col font-sans overflow-x-hidden pb-20">
 
       {/* GPU-composited animated gradient background shared across entire site & footer */}
       <div className="animated-bg-layer" aria-hidden="true" />
@@ -702,12 +703,12 @@ export default function App() {
         {viewMode === 'split' && (
           <div 
             ref={splitContainerRef}
-            className="relative flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[calc(100vh-230px)] min-h-0 lg:min-h-[580px] select-none"
+            className="relative flex flex-col lg:flex-row gap-4 lg:gap-3 h-auto lg:h-[460px] xl:h-[500px] min-h-0 select-none"
           >
             
             {/* Left Pane: Interactive Hyderabad Map (Adjustable Width on Desktop / Full Width Top on Mobile) */}
             <div 
-              className={`h-[360px] sm:h-[420px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
+              className={`h-[280px] sm:h-[340px] lg:h-full w-full flex flex-col overflow-hidden rounded-3xl shrink-0 ${
                 isDraggingSplit ? 'duration-0 pointer-events-none' : 'transition-[width] duration-150'
               }`}
               style={{ width: isDesktop ? `${splitRatio}%` : '100%' }}
@@ -739,9 +740,9 @@ export default function App() {
                   ? 'bg-emerald-500 shadow-xl shadow-emerald-500/50 w-5 ring-2 ring-emerald-400' 
                   : 'hover:bg-emerald-500/20 dark:bg-slate-800/85 bg-white/90 border dark:border-slate-700/60 border-slate-300/80 shadow-sm'
               }`}
-              title="Drag horizontally to resize Map & Jobs (Double-click to reset 58:42)"
+              title="Drag horizontally to resize Map & Companies (Double-click to reset 52:48)"
               onDoubleClick={() => {
-                setSplitRatio(58);
+                setSplitRatio(52);
                 window.dispatchEvent(new Event('resize'));
               }}
             >
@@ -873,7 +874,7 @@ export default function App() {
 
         {/* VIEW 2: FULL MAP VIEW */}
         {viewMode === 'map' && (
-          <div className="h-[calc(100vh-270px)] min-h-[580px] flex flex-col">
+          <div className="h-[480px] lg:h-[calc(100vh-260px)] min-h-[440px] flex flex-col">
             <MapView
               companies={filteredCompanies}
               selectedCompany={selectedCompany}
@@ -1038,6 +1039,11 @@ export default function App() {
       />
 
       {/* Modals */}
+      <FloatingTabBar
+        viewMode={viewMode}
+        setViewMode={handleSetViewMode}
+      />
+
       <JobDetailsModal
         job={selectedJob}
         company={selectedJob ? companyMap[selectedJob.companyId] : null}

@@ -724,3 +724,125 @@ html.light .uiverse-button:hover .uiverse-button__icon-wrapper {
 #toggle:checked + svg #stars {
   opacity: 1;
 }
+
+/* iOS 26 Floating Liquid-Glass Tab Bar */
+.ios-floating-bar {
+  --accent: oklch(0.64 0.2 265);
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  z-index: 45;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  max-width: calc(100vw - 20px);
+  border-radius: 999px;
+  isolation: isolate;
+  background: color-mix(in oklab, white 16%, transparent);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 20px 44px -20px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  transition: padding 0.45s cubic-bezier(0.34, 1.4, 0.5, 1), gap 0.45s;
+}
+
+html.light .ios-floating-bar {
+  background: color-mix(in oklab, #1e1b4b 58%, transparent);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 20px 44px -18px rgba(15, 23, 42, 0.45);
+}
+
+.ios-floating-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.2s, padding 0.45s cubic-bezier(0.34, 1.4, 0.5, 1);
+}
+
+@media (max-width: 480px) {
+  .ios-floating-bar {
+    gap: 3px;
+    padding: 6px 8px;
+    bottom: 14px;
+  }
+
+  .ios-floating-tab {
+    gap: 5px;
+    min-height: 40px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+}
+
+.ios-floating-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.ios-floating-lbl {
+  max-width: 96px;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 1;
+  transition: max-width 0.45s cubic-bezier(0.34, 1.4, 0.5, 1), opacity 0.3s;
+}
+
+.ios-floating-tab[aria-current='page'] {
+  background: var(--accent);
+  box-shadow: 0 6px 16px -6px color-mix(in oklab, var(--accent) 70%, transparent);
+}
+
+.ios-floating-tab:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.ios-floating-tab[aria-current='page']:hover {
+  background: var(--accent);
+}
+
+.ios-floating-tab:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.ios-floating-bar.is-compact {
+  padding: 8px;
+  gap: 2px;
+}
+
+.ios-floating-bar.is-compact .ios-floating-lbl {
+  max-width: 0;
+  opacity: 0;
+  margin: 0;
+}
+
+.ios-floating-bar.is-compact .ios-floating-tab {
+  padding: 0 12px;
+  gap: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ios-floating-bar,
+  .ios-floating-lbl,
+  .ios-floating-tab {
+    transition: none;
+  }
+}

@@ -3,15 +3,12 @@ import {
   Briefcase, 
   Building2, 
   Bookmark, 
-  BarChart3, 
-  Compass, 
-  Map as MapIcon
+  BarChart3
 } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
 import CharminarLogo from './CharminarLogo';
 
 export default function Navbar({ 
-  viewMode, 
   setViewMode, 
   totalCompanies, 
   totalJobs, 
@@ -116,72 +113,6 @@ export default function Navbar({
             isDark={isDark} 
             onToggle={onToggleTheme} 
           />
-        </div>
-
-        {/* ROW 2: View Switchers */}
-        <div className="py-1.5 sm:py-2 border-t dark:border-purple-900/40 border-slate-200/40 flex items-center justify-between gap-2">
-          
-          {/* View Mode Switcher Buttons */}
-          <div className="grid grid-cols-4 sm:inline-flex items-center gap-1 sm:gap-1.5 dark:bg-[#140729]/80 bg-slate-100/90 p-1 sm:p-1.5 rounded-2xl border dark:border-purple-800/60 border-slate-200 shadow-sm w-full sm:w-auto">
-            
-            <button
-              onClick={() => setViewMode('split')}
-              aria-label="Switch to Split Map and Startups View"
-              aria-pressed={viewMode === 'split'}
-              className={`flex items-center justify-center gap-1.5 py-1.5 sm:py-2 px-2 sm:px-4 rounded-xl text-xs font-extrabold whitespace-nowrap transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-purple-400 ${
-                viewMode === 'split'
-                  ? 'dark:bg-gradient-to-r dark:from-purple-600 dark:to-fuchsia-600 dark:text-white bg-gradient-to-r from-orange-500 to-purple-600 text-white shadow-md'
-                  : 'dark:text-slate-300 dark:hover:text-white dark:hover:bg-purple-900/40 text-slate-700 hover:text-slate-950 hover:bg-white/70'
-              }`}
-            >
-              <Compass className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-              <span>Split View</span>
-            </button>
-
-            <button
-              onClick={() => setViewMode('map')}
-              aria-label="Switch to Full Map View"
-              aria-pressed={viewMode === 'map'}
-              className={`flex items-center justify-center gap-1.5 py-1.5 sm:py-2 px-2 sm:px-4 rounded-xl text-xs font-extrabold whitespace-nowrap transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-purple-400 ${
-                viewMode === 'map'
-                  ? 'dark:bg-gradient-to-r dark:from-purple-600 dark:to-fuchsia-600 dark:text-white bg-gradient-to-r from-orange-500 to-purple-600 text-white shadow-md'
-                  : 'dark:text-slate-300 dark:hover:text-white dark:hover:bg-purple-900/40 text-slate-700 hover:text-slate-950 hover:bg-white/70'
-              }`}
-            >
-              <MapIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-              <span>Full Map</span>
-            </button>
-
-            <button
-              onClick={() => setViewMode('jobs')}
-              aria-label="Switch to Jobs Board View"
-              aria-pressed={viewMode === 'jobs'}
-              className={`flex items-center justify-center gap-1.5 py-1.5 sm:py-2 px-2 sm:px-4 rounded-xl text-xs font-extrabold whitespace-nowrap transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-purple-400 ${
-                viewMode === 'jobs'
-                  ? 'dark:bg-gradient-to-r dark:from-purple-600 dark:to-fuchsia-600 dark:text-white bg-gradient-to-r from-orange-500 to-purple-600 text-white shadow-md'
-                  : 'dark:text-slate-300 dark:hover:text-white dark:hover:bg-purple-900/40 text-slate-700 hover:text-slate-950 hover:bg-white/70'
-              }`}
-            >
-              <Briefcase className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-              <span>Jobs Board</span>
-            </button>
-
-            <button
-              onClick={() => setViewMode('companies')}
-              aria-label="Switch to Directory View"
-              aria-pressed={viewMode === 'companies'}
-              className={`flex items-center justify-center gap-1.5 py-1.5 sm:py-2 px-2 sm:px-4 rounded-xl text-xs font-extrabold whitespace-nowrap transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-purple-400 ${
-                viewMode === 'companies'
-                  ? 'dark:bg-gradient-to-r dark:from-purple-600 dark:to-fuchsia-600 dark:text-white bg-gradient-to-r from-orange-500 to-purple-600 text-white shadow-md'
-                  : 'dark:text-slate-300 dark:hover:text-white dark:hover:bg-purple-900/40 text-slate-700 hover:text-slate-950 hover:bg-white/70'
-              }`}
-            >
-              <Building2 className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-              <span>Directory</span>
-            </button>
-
-          </div>
-
         </div>
 
       </div>
