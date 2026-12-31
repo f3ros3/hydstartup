@@ -1,6 +1,6 @@
 // Curated Hyderabad Tech Jobs Database
 // Auto-synced and generated from career crawlers.
-// Total Jobs: 318
+// Total Jobs: 319
 
 export const HYDERABAD_JOBS = [
   {
@@ -2605,7 +2605,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zelis-2",
     "companyId": "zelis",
     "companyName": "Zelis",
-    "title": "Business Analyst",
+    "title": "Service Reliability Specialist",
     "roleCategory": "Engineering",
     "industry": "FinTech / SaaS",
     "experience": "3-6 yrs",
@@ -2635,11 +2635,48 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://careers.zelis.com/us/en/job/JR111742/Business-Analyst",
-    "jobUrl": "https://careers.zelis.com/us/en/job/JR111742/Business-Analyst"
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111539/Service-Reliability-Specialist"
   },
   {
     "id": "job-zelis-3",
+    "companyId": "zelis",
+    "companyName": "Zelis",
+    "title": "Manager, Provider Dispute Resolution",
+    "roleCategory": "Engineering",
+    "industry": "FinTech / SaaS",
+    "experience": "3-6 yrs",
+    "experienceLevel": "Fresher (0-1 yr)",
+    "workMode": "Hybrid",
+    "salaryRange": "Not Disclosed",
+    "postedDaysAgo": 3,
+    "hubId": "financial-district",
+    "area": "Financial District, Hyderabad",
+    "skills": [
+      "Software Engineering",
+      "System Design",
+      "Cloud Platforms"
+    ],
+    "description": "Exciting engineering and technical opportunities at Zelis Hyderabad.",
+    "responsibilities": [
+      "Architect and ship production-grade systems for Zelis.",
+      "Collaborate with global product and engineering teams.",
+      "Ensure top-tier reliability, performance, and unit test coverage."
+    ],
+    "requirements": [
+      "3+ years of relevant software development experience.",
+      "Solid grasp of data structures, algorithms, and cloud design."
+    ],
+    "perks": [
+      "Competitive Compensation & ESOPs",
+      "Comprehensive Family Medical Insurance",
+      "Flexible Hybrid Work & Learning Budget"
+    ],
+    "applyUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution",
+    "jobUrl": "https://careers.zelis.com/us/en/job/JR111509/Manager-Provider-Dispute-Resolution"
+  },
+  {
+    "id": "job-zelis-4",
     "companyId": "zelis",
     "companyName": "Zelis",
     "title": "Leadership",
@@ -2649,7 +2686,7 @@ export const HYDERABAD_JOBS = [
     "experienceLevel": "Fresher (0-1 yr)",
     "workMode": "Hybrid",
     "salaryRange": "Not Disclosed",
-    "postedDaysAgo": 3,
+    "postedDaysAgo": 4,
     "hubId": "financial-district",
     "area": "Financial District, Hyderabad",
     "skills": [
