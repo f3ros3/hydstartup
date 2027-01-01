@@ -11089,7 +11089,7 @@ export const HYDERABAD_JOBS = [
     "id": "job-zoho-2",
     "companyId": "zoho",
     "companyName": "Zoho",
-    "title": "OpManager Nexus",
+    "title": "Patch Manager Plus",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
@@ -11119,14 +11119,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.manageengine.com/it-operations-management/?ireft=zoho&sec=securityanditmanagement",
-    "jobUrl": "https://www.manageengine.com/it-operations-management/?ireft=zoho&sec=securityanditmanagement"
+    "applyUrl": "https://www.manageengine.com/patch-management/?ireft=zoho&sec=securityanditmanagement",
+    "jobUrl": "https://www.manageengine.com/patch-management/?ireft=zoho&sec=securityanditmanagement"
   },
   {
     "id": "job-zoho-3",
     "companyId": "zoho",
     "companyName": "Zoho",
-    "title": "Patch Manager Plus",
+    "title": "Mobile Device Manager Plus",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
@@ -11156,14 +11156,14 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.manageengine.com/patch-management/?ireft=zoho&sec=securityanditmanagement",
-    "jobUrl": "https://www.manageengine.com/patch-management/?ireft=zoho&sec=securityanditmanagement"
+    "applyUrl": "https://www.zoho.com/mdm-cloud.html?ireft=zoho&sec=securityanditmanagement",
+    "jobUrl": "https://www.zoho.com/mdm-cloud.html?ireft=zoho&sec=securityanditmanagement"
   },
   {
     "id": "job-zoho-4",
     "companyId": "zoho",
     "companyName": "Zoho",
-    "title": "Mobile Device Manager Plus",
+    "title": "OpManager Nexus",
     "roleCategory": "Engineering",
     "industry": "SaaS / Enterprise",
     "experience": "3-6 yrs",
@@ -11193,8 +11193,8 @@ export const HYDERABAD_JOBS = [
       "Comprehensive Family Medical Insurance",
       "Flexible Hybrid Work & Learning Budget"
     ],
-    "applyUrl": "https://www.zoho.com/mdm-cloud.html?ireft=zoho&sec=securityanditmanagement",
-    "jobUrl": "https://www.zoho.com/mdm-cloud.html?ireft=zoho&sec=securityanditmanagement"
+    "applyUrl": "https://www.manageengine.com/it-operations-management/?ireft=zoho&sec=securityanditmanagement",
+    "jobUrl": "https://www.manageengine.com/it-operations-management/?ireft=zoho&sec=securityanditmanagement"
   },
   {
     "id": "job-tiger-analytics-1",
